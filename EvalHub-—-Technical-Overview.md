@@ -1,9 +1,3 @@
-# EvalHub — Technical Overview
-
-Focuses on what the system is, how it's built, and how pieces connect. Skip to "Data Model" if you already know the use-case.*
-
----
-
 ## What EvalHub Is
 
 EvalHub is a **Kubernetes-native LLM evaluation orchestration platform** built by Red Hat and shipped as part of OpenShift AI (RHOAI). Its job is to let data scientists and platform engineers run reproducible, structured evaluations of language models against standard benchmarks and custom datasets — without knowing the internals of any particular evaluation framework (lm-evaluation-harness, RAGAS, DeepEval, Garak, etc.).
